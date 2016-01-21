@@ -1,4 +1,5 @@
 # Basics
+[Learn basic Java.](https://www.youtube.com/playlist?list=PLFE2CE09D83EE3E28)
 
 # Robot Objects
 
