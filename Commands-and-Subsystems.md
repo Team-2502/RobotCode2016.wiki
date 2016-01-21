@@ -4,4 +4,4 @@ Commands are used to control the robot, they activate [Subsystems](#Subsystems) 
 # Command Groups
 
 # Subsystems
-Subsystems are individual parts of the robot like the drive train or ball shooter. They get activated by [Commands](#Subsystems).
+Subsystems are individual parts of the robot like the drive train or ball shooter. They get activated by [Commands](#Commands).
