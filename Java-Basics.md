@@ -8,7 +8,7 @@ Java is an **O**bject **O**rientated **P**rogramming language. This means that e
 
 # Data Types
 int - a non-decimal number.
-double - A number with decimals  
+<br>double - A number with decimals  
 boolean - A true/false value.  
 String - a string - text  
 
