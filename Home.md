@@ -1,3 +1,4 @@
+# [Please use updated wiki!](https://github.com/Team-2502/TeamWiki/wiki)
 Welcome to the RobotCode2016 wiki!
 
 Basic Git Branching, same as the ReadMe
